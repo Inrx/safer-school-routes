@@ -1,0 +1,26 @@
+[project]
+name = "safer-school-routes"
+version = "0.1.0"
+description = "Safer ways to school, for any city or parish on OpenStreetMap"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "folium>=0.17",
+    "geopandas>=1.0",
+    "marimo>=0.26",
+    "matplotlib",
+    "numba>=0.61",
+    "numpy",
+    "osmnx>=2.0",
+    "pandas",
+    "plotly>=6",
+    "rasterio>=1.4",
+    "scipy",
+    "shapely>=2.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
