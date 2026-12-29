@@ -4,7 +4,7 @@ A [marimo](https://marimo.io) notebook that shows which schools have safe walkin
 
 Type the name of a city, choose all of it or only some of its parishes, and press **Calculate**.
 
-It is the customizable sibling of [setubal-school-routes](https://github.com/Inrx/setubal-school-routes), a website about Setúbal, Portugal. Both use the same rules, and a test checks that they give the same numbers.
+It is the customizable sibling of [a-caminho-da-escola-setubal](https://github.com/Inrx/a-caminho-da-escola-setubal), a website about Setúbal, Portugal. Both use the same rules, and a test checks that they give the same numbers.
 
 ## Start
 
